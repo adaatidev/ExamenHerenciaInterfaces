@@ -1,5 +1,8 @@
 package mandos;
 
+/**
+ * Interfaz para modificar la velocidad
+ */
 public interface ModificarVelocidad {
 
 	/**

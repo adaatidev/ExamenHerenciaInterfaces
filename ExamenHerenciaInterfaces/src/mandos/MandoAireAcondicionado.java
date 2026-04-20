@@ -10,7 +10,7 @@ public class MandoAireAcondicionado extends Mando implements ModificarVelocidad 
 	private String modos[] = { "FRÍO", "CALOR" };
 	private int modoActual = 0;
 	private double temperatura = 21.0;
-	private int velocidad;
+	private int velocidad = 0;
 
 	// Constructor con parámetros
 	public MandoAireAcondicionado(int modelo, double precio) {

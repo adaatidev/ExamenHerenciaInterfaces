@@ -1,5 +1,8 @@
 package mandos;
 
+/**
+ * Interfaz para modificar el volumen
+ */
 public interface ModificarVolumen {
 
 	/**

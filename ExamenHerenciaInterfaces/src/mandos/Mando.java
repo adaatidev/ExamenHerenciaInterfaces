@@ -1,5 +1,8 @@
 package mandos;
 
+/**
+ * Clase abstracta de Mando con sus métodos + método abstracto
+ */
 public abstract class Mando implements Comparable<Mando> {
 
 	// Variables que tienen todos los mandos
